@@ -5,3 +5,8 @@ Påbörjat webbshopp, teknisk research skisser/dylikt. Webbshoppen ska sälja en
 
 ##Torsdagen den 28 mars##
 Fixade en stabil header som anpassar sig till fönstret, nästa gång ska jag fixa en grid med alla produkter samt en kundkorg med javascript
+
+##Fredagen den 29 mars##
+Fixade grid, samt stylade knapparna. 
+
+TODO: fixa en kundkorg med position:sticky samt en fin grid med alla produkter

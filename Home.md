@@ -10,3 +10,12 @@ Fixade en stabil header som anpassar sig till fönstret, nästa gång ska jag fi
 Fixade grid, samt stylade knapparna. 
 
 TODO: fixa en kundkorg med position:sticky samt en fin grid med alla produkter
+
+
+
+Den 3e april 2019
+
+##Vad jag ska göra idag##
+* fixa en grid med 3 rutor 
+* lägga till bilderna
+* lägga till knapparna
